@@ -23,7 +23,7 @@ Tuya developer project — this needs your phone (Wipro app) and any browser.
    screen — the in-app Tuya scanner, not the phone camera), scan the QR, and confirm.
 3. The bulb should now appear under the project's device list. Note its **Device ID**.
 
-## 3. Store the credentials on disk (do NOT paste them into chat)
+## 3. Store the credentials on disk
 ```bash
 cd ~/Documents/Projects/lightctl
 # create tuya-creds.json with your real values:
