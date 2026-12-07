@@ -1,0 +1,17 @@
+.venv/
+scan.json
+snapshot.json
+bulb.json
+tuya-creds.json
+devices.json
+tinytuya.json
+__pycache__/
+*.pyc
+.env
+.DS_Store
+_upstream/
+dist/
+bin/
+swift/.build/
+swift/_upstream/
+*.log
