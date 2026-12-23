@@ -1,3 +1,5 @@
+> **Archived:** This repository has moved to **[tabspacecoder/smartwatts](https://github.com/tabspacecoder/smartwatts)** (multi-device lights, smart plugs, live telemetry & hourly electricity monitoring).
+
 # 💡 LightMenu
 
 A native macOS menu-bar app for your **Wipro (Tuya) smart bulb** — colour wheel, white temperature, brightness, scenes, and a **Screen Sync** mode that makes the bulb follow the dominant colour of your display (ambilight-style).
